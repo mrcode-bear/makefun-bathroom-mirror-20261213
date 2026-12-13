@@ -13,7 +13,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // loved and capable are settled facts, the toothpaste is the only
 // fixable problem, and it is one the reader can check in the mirror
 // they are literally looking at. Warm first, dry punchline second,
-// nothing mean, readable at a glance while half awake.
+// nothing mean, readable at a glance while half awake. Revised after
+// running the entry: the note stays one line, no trailing newline.
 const LINE =
   "Morning. You're loved, you're capable, and there's toothpaste on your chin — only one of those needs fixing before work.";
 
